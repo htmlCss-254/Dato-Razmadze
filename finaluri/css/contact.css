@@ -1,0 +1,261 @@
+html,
+body {
+    min-height:100%;
+    background-color: #faf5ef;
+    margin:0;
+}
+body {
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+main {
+    flex:1;
+}
+.hedi i {
+    color:#c6925e;
+    font-size:50px;
+}
+
+.hedi header {
+    display:flex;
+    background-color:#311f1c;
+    padding:20px;
+    justify-content:space-between;
+    height:50px;
+}
+
+.hedi h3 {
+    color:white;
+    position:relative;
+    top:-8.5px;
+    left:-230px;
+}
+
+.hedi a {
+    color:white;
+    text-decoration:none;
+    font-size:23px;
+    position:relative;
+    top:15px;
+}
+
+.hedi a:hover {
+    color:#c6925e;
+    position:relative;
+    text-decoration:underline;
+    text-underline-offset:20px;
+}
+
+.hedi button {
+    background-color:#c6925e;
+    border:none;
+    color:white;
+    border-radius:5px;
+    height:50px;
+    width:120px;
+    cursor:pointer;
+}
+
+.navi nav {
+    display:flex;
+    gap:40px;
+}
+.fff1 {
+    display: flex;
+    flex-direction: column;
+    margin-left: -200px;
+    margin-top: -200px;
+}
+.fff1 h1 {
+    width: 290px;
+    margin-bottom: -10px;
+    color: white;
+    text-shadow:0 5px 9px rgba(0,0,0,0.8);
+    border-radius: 2px;
+}
+.fff1 p {
+    width: 450px;
+    text-shadow:0 5px 9px rgba(0,0,0,0.8);
+}
+.bq1 {
+    background: url("../contact/pic12.jpg");
+    padding: 250px;
+    background-size: cover;
+}
+.touch1 {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-color: white;
+    padding:50px;
+    border-radius: 13px;
+    height: 190px;
+}
+.touch2 {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-color: white;
+    padding:50px;
+    height: 190px;
+    border-radius: 13px;
+}
+.touch3 {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-color: white;
+    padding:50px;
+    border-radius: 13px;
+    height: 190px;
+}
+.touch {
+    display: flex;
+    justify-content: center;
+    gap:200px;
+}
+.message input {
+    width: 600px;
+    border-radius: 4px;
+}
+.message {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    width: 650px;
+    margin-left: 50px;
+    text-align: center;
+    margin-top: 50px;
+    border-radius: 15px;
+    height: 900px;
+}
+.message input:focus {
+    background-color: #e1e1e1;
+}
+.message1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.message1 button {
+    width: 607px;
+    margin-top: 20px;
+    height: 50px;
+    color: white;
+    background-color: #c6925e;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.lokacia {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    width: 700px;
+    text-align: center;
+    align-items: center;
+    border-radius: 15px;
+    margin-top: 50px;
+}
+.lokacia p {
+    width: 400px;
+}
+.message0 {
+    display: flex;
+    gap:30px;
+    justify-content: center;
+}
+.fut footer {
+    background-color:#311f1c;
+    padding:50px;
+    display:flex;
+    justify-content:space-between;
+}
+.futi {
+    display:flex;
+    flex-direction:row;
+    gap:20px;
+    justify-content:start;
+}
+
+
+.futi h3 {
+    color:white;
+    margin-top:22px;
+    margin-left:-10px;
+}
+
+
+.futi i {
+    color:#c6925e;
+    font-size:40px;
+    margin-top:10px;
+}
+
+
+.fut p {
+    color:white;
+    width:220px;
+}
+.linke {
+    text-align:center;
+    flex-direction:column;
+    display:flex;
+    gap:5px;
+}
+
+
+.linke a {
+    color:white;
+    text-decoration:none;
+}
+
+
+.linke a:hover {
+    color:#c6925e;
+    text-underline-offset:2px;
+    text-decoration:underline;
+}
+
+
+.linke h3 {
+    color:white;
+}
+
+
+.contaqti {
+    text-align:center;
+}
+
+
+.contaqti h3 {
+    color:white;
+}
+.contaqti i {
+    color:#9c734a;
+}
+
+
+html,
+body {
+    min-height:100%;
+}
+
+
+body {
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+
+main {
+    flex:1;
+}
+footer {
+    margin-top: 200px;
+}
+.touch i {
+    color: #c6925e;
+}

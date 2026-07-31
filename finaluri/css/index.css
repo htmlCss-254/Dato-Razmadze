@@ -1,0 +1,349 @@
+body {
+    background-color: #faf5ef;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.hedi i {
+    color:#c6925e;
+    font-size:50px;
+}
+
+.hedi header {
+    display:flex;
+    background-color:#311f1c;
+    padding:20px;
+    justify-content:space-between;
+    height:50px;
+}
+
+.hedi h3 {
+    color:white;
+    position:relative;
+    top:-8.5px;
+    left:-230px;
+}
+
+.hedi a {
+    color:white;
+    text-decoration:none;
+    font-size:23px;
+    position:relative;
+    top:15px;
+}
+
+.hedi a:hover {
+    color:#c6925e;
+    position:relative;
+    text-decoration:underline;
+    text-underline-offset:20px;
+}
+
+.hedi button {
+    background-color:#c6925e;
+    border:none;
+    color:white;
+    border-radius:5px;
+    height:50px;
+    width:120px;
+    cursor:pointer;
+}
+
+.navi nav {
+    display:flex;
+    gap:40px;
+}
+
+.shua {
+    background:url("../main/cozy.jpg");
+    padding:200px;
+    background-size:cover;
+    height:300px;
+    display:flex;
+    flex-direction:column;
+}
+
+.shua h1 {
+    color:white;
+    font-size:55px;
+    position:relative;
+    right:90px;
+    width:300px;
+    bottom:200px;
+    font-style:italic;
+}
+
+.shua p {
+    color:white;
+    width:450px;
+    position:relative;
+    right:100px;
+    bottom:250px;
+    font-style:italic;
+    line-height:1.6;
+}
+
+.shua h1,
+.shua p {
+    text-shadow:0 5px 9px rgba(0,0,0,0.8);
+    background-color:rgba(72,47,9,0.092);
+    padding:15px;
+    border-radius:20px;
+    position:relative;
+}
+
+.bolo h2 {
+    text-align:center;
+}
+
+.ikon {
+    color:#9c734a;
+    text-align:center;
+}
+
+.card1 {
+    display:flex;
+    flex-direction:column;
+    background-color:white;
+    text-align:center;
+    padding:70px;
+    border-radius:20px;
+    box-shadow:1px 1px 10px black;
+}
+
+.card1 p {
+    width:250px;
+}
+
+.card2 p {
+    width:250px;
+}
+
+.card3 p {
+    width:250px;
+}
+
+.card2 {
+    display:flex;
+    flex-direction:column;
+    text-align:center;
+    background-color:white;
+    padding:70px;
+    border-radius:20px;
+    box-shadow:1px 1px 15px black;
+}
+
+.card3 {
+    display:flex;
+    flex-direction:column;
+    text-align:center;
+    background-color:white;
+    padding:70px;
+    border-radius:20px;
+    box-shadow:1px 1px 15px black;
+}
+
+.kard {
+    margin-top:20px;
+    display:flex;
+    gap:120px;
+    justify-content:center;
+}
+
+.best0 {
+    display:flex;
+    margin-top:25px;
+    justify-content:center;
+    gap:20px;
+    text-align:center;
+}
+
+.best1 img {
+    width:250px;
+    height:250px;
+    border-radius:9px;
+}
+
+.best2 img {
+    width:250px;
+    height:250px;
+    border-radius:9px;
+}
+
+.best3 img {
+    width:250px;
+    height:250px;
+    border-radius:9px;
+}
+
+.best4 img {
+    width:250px;
+    height:250px;
+    border-radius:9px;
+}
+.best1 p {
+    margin-top:-20px;
+}
+
+.best2 p {
+    margin-top:-20px;
+}
+
+.best3 p {
+    margin-top:-20px;
+}
+
+.best4 p {
+    margin-top:-20px;
+}
+
+.qved {
+    background:url("../main/beansss.png");
+    color:white;
+    padding:170px;
+    height:50px;
+}
+
+.qveda p {
+    margin-bottom:100px;
+    width:280px;
+    color:antiquewhite;
+    text-align:center;
+}
+
+.qveda i {
+    color:rgb(243,216,85);
+}
+
+.qveda {
+    display:flex;
+    justify-content:center;
+    gap:200px;
+    text-align:center;
+}
+
+
+/* UPDATED FROM .qved h1 TO .qved h2 */
+.qved h2 {
+    margin-top:-130px;
+    text-align:center;
+}
+
+
+.fut footer {
+    background-color:#311f1c;
+    padding:50px;
+    display:flex;
+    justify-content:space-between;
+}
+
+
+.card1:hover {
+    transform:translateY(-8px);
+    transition:.3s;
+}
+
+.card2:hover {
+    transform:translateY(-8px);
+    transition:.3s;
+}
+
+.card3:hover {
+    transform:translateY(-8px);
+    transition:.3s;
+}
+
+
+.futi {
+    display:flex;
+    flex-direction:row;
+    gap:20px;
+    justify-content:start;
+}
+
+
+.futi h3 {
+    color:white;
+    margin-top:22px;
+    margin-left:-10px;
+}
+
+
+.futi i {
+    color:#c6925e;
+    font-size:40px;
+    margin-top:10px;
+}
+
+
+.fut p {
+    color:white;
+    width:220px;
+}
+
+
+.oe1 {
+    display:flex;
+    flex-direction:column;
+}
+
+
+.linke {
+    text-align:center;
+    flex-direction:column;
+    display:flex;
+    gap:5px;
+}
+
+
+.linke a {
+    color:white;
+    text-decoration:none;
+}
+
+
+.linke a:hover {
+    color:#c6925e;
+    text-underline-offset:2px;
+    text-decoration:underline;
+}
+
+
+.linke h3 {
+    color:white;
+}
+
+
+.contaqti {
+    text-align:center;
+}
+
+
+.contaqti h3 {
+    color:white;
+}
+
+
+.contaqti i {
+    color:#9c734a;
+}
+
+
+html,
+body {
+    min-height:100%;
+}
+
+
+body {
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+
+main {
+    flex:1;
+}

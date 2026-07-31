@@ -1,0 +1,191 @@
+body {
+    background-color: #ffffff;
+    margin:0;
+}
+
+.hedi i {
+    color:#c6925e;
+    font-size:50px;
+}
+
+.hedi header {
+    display:flex;
+    background-color:#311f1c;
+    padding:20px;
+    justify-content:space-between;
+    height:50px;
+}
+
+.hedi h3 {
+    color:white;
+    position:relative;
+    top:-8.5px;
+    left:-230px;
+}
+
+.hedi a {
+    color:white;
+    text-decoration:none;
+    font-size:23px;
+    position:relative;
+    top:15px;
+}
+
+.hedi a:hover {
+    color:#c6925e;
+    position:relative;
+    text-decoration:underline;
+    text-underline-offset:20px;
+}
+
+.hedi button {
+    background-color:#c6925e;
+    border:none;
+    color:white;
+    border-radius:5px;
+    height:50px;
+    width:120px;
+    cursor:pointer;
+}
+
+.navi nav {
+    display:flex;
+    gap:40px;
+}
+.blogi {
+    text-align: center;
+    background-color: #faf5ef;
+    margin: 0;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.blog a {
+    color:#c6925e;
+    text-decoration: none;
+    font-weight: bolder;
+}
+.blog img {
+    width: 400px;
+    height: 350px;
+    border-radius: 15px;
+}
+.blog1 {
+    display: flex;
+    flex-direction: column;
+}
+.OO {
+    display: flex;
+    gap:50px;
+    justify-content: left;
+    margin-left: 50px;
+}
+.blog2 {
+    display: flex;
+    flex-direction: column;
+}
+.OOO {
+    display: flex;
+    gap:50px;
+    justify-content: left;
+    margin-top: 30px;
+    margin-left: 50px;
+}
+.blogii {
+    display: flex;
+    flex-direction: column;
+}
+.AEEE {
+    display: flex;
+    gap:50px;
+    justify-content: left;
+    margin-top: 30px;
+    margin-left: 50px;
+}
+.fut footer {
+    background-color:#311f1c;
+    padding:50px;
+    display:flex;
+    justify-content:space-between;
+}
+.futi {
+    display:flex;
+    flex-direction:row;
+    gap:20px;
+    justify-content:start;
+}
+
+
+.futi h3 {
+    color:white;
+    margin-top:22px;
+    margin-left:-10px;
+}
+
+
+.futi i {
+    color:#c6925e;
+    font-size:40px;
+    margin-top:10px;
+}
+
+
+.fut p {
+    color:white;
+    width:220px;
+}
+.linke {
+    text-align:center;
+    flex-direction:column;
+    display:flex;
+    gap:5px;
+}
+
+
+.linke a {
+    color:white;
+    text-decoration:none;
+}
+
+
+.linke a:hover {
+    color:#c6925e;
+    text-underline-offset:2px;
+    text-decoration:underline;
+}
+
+
+.linke h3 {
+    color:white;
+}
+
+
+.contaqti {
+    text-align:center;
+}
+
+
+.contaqti h3 {
+    color:white;
+}
+.contaqti i {
+    color:#9c734a;
+}
+
+
+html,
+body {
+    min-height:100%;
+}
+
+
+body {
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+main {
+    flex:1;
+}
+footer {
+    margin-top: 200px;
+}
